@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Redirecting to nguyenbinh.cv</title>
+  <link rel="canonical" href="https://nguyenbinh.cv/">
+  <meta http-equiv="refresh" content="0; url=https://nguyenbinh.cv/">
+  <script>
+    (function () {
+      var path = (location.pathname || '/').replace(/^\/+/, '/');
+      var target = 'https://nguyenbinh.cv' + path + (location.search || '') + (location.hash || '');
+      location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>Đang chuyển hướng sang <a id="r" href="https://nguyenbinh.cv/">https://nguyenbinh.cv/</a>...</p>
+  <script>
+    var p = (location.pathname || '/').replace(/^\/+/, '/');
+    var u = 'https://nguyenbinh.cv' + p + (location.search || '') + (location.hash || '');
+    var a = document.getElementById('r');
+    if (a) { a.href = u; a.textContent = u; }
+  </script>
+</body>
+</html>
